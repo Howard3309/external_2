@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 "This is DIFFERENT line from feature-B" 
+=======
+"This is line from feature-A" 
+>>>>>>> feature-A
